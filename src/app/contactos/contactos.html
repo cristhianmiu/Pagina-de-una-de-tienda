@@ -1,0 +1,26 @@
+<section class="contact-container">
+<h1 class="title">Contacto</h1>
+
+
+<form (ngSubmit)="send()" #contactForm="ngForm">
+<div class="form-group">
+<label>Nombre</label>
+<input type="text" [(ngModel)]="form.name" name="name" required />
+</div>
+
+
+<div class="form-group">
+<label>Email</label>
+<input type="email" [(ngModel)]="form.email" name="email" required />
+</div>
+
+
+<div class="form-group">
+<label>Mensaje</label>
+<textarea [(ngModel)]="form.message" name="message" rows="5" required></textarea>
+</div>
+
+
+<button type="submit" [disabled]="!contactForm.form.valid">Enviar</button>
+</form>
+</section>

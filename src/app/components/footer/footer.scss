@@ -1,0 +1,92 @@
+/* ---------------- estilos del footer ---------------- */
+.footer {
+    background: #0c0c0c;
+    color: #f2f2f2;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    transition: background 0.3s ease, color 0.3s ease;
+
+    &__content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+
+    &__logo {
+        font-size: 1.6rem;
+        font-weight: 700;
+
+        span {
+            color: #4cc9f0;
+        }
+    }
+
+    &__nav {
+        display: flex;
+        gap: 1.5rem;
+
+        a {
+            color: #d9d9d9;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: 0.3s ease;
+
+            &:hover {
+                color: #4cc9f0;
+            }
+        }
+    }
+
+    &__bottom {
+        text-align: center;
+        font-size: 0.9rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1rem;
+    }
+}
+
+/* 🌙 Botón modo oscuro */
+.footer__darkmode-btn {
+    background: transparent;
+    border: 1px solid #4cc9f0;
+    color: #4cc9f0;
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    &:hover {
+        background: #4cc9f0;
+        color: #000;
+    }
+}
+
+/* 🌙 DARK MODE */
+body.dark-mode .footer {
+    background: #ffffff;
+    color: #111;
+
+    .footer__nav a {
+        color: #333;
+
+        &:hover {
+            color: #4cc9f0;
+        }
+    }
+
+    .footer__bottom {
+        border-top: 1px solid rgba(0, 0, 0, 0.15);
+    }
+}
+
+/* 📱 Responsivo */
+@media (max-width: 600px) {
+    .footer__content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
