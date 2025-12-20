@@ -1,168 +1,237 @@
-/* GENERAL */
-section {
-    padding: 4rem 1.5rem;
-    max-width: 1200px;
-    margin: auto;
+
+.home {
+  width: 100%;
+  height: 87vh;
+  background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-/* BUTTONS */
-.btn-primary {
-    display: inline-block;
-    padding: 0.9rem 1.3rem;
-    background: linear-gradient(180deg, #2d8ef7, #1b6fe6);
-    color: #fff;
-    font-weight: 600;
-    text-decoration: none;
-    border-radius: 12px;
-    box-shadow: 0 6px 18px rgba(27, 111, 230, 0.18);
+.home__content {
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 1rem;
 }
 
-.btn-secondary {
-    display: inline-block;
-    padding: 0.8rem 1.2rem;
-    background: #f0f4ff;
-    color: #1a3c88;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: 600;
+.home__title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
 }
 
-.big-btn {
-    padding: 1rem 1.8rem;
-    font-size: 1.1rem;
+.home__subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
 }
 
-/* HERO */
-.hero {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
-    align-items: center;
-    padding-top: 5rem;
+.home__cta {
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  background: #0077ff;
+  color: white;
+  cursor: pointer;
 }
 
-.hero-content h1 {
-    font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 800;
-    margin-bottom: 1rem;
+.gallery {
+  padding: 6rem 2rem;
+  background: #fff;
 }
 
-.hero-content p {
-    font-size: 1.1rem;
-    max-width: 600px;
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery__item {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.testimonials {
+  padding: 6rem 2rem;
+  background: #f1f1f1;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.testimonials p {
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  color: #555;
+}
+
+.testimonials__slider {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.testimonial {
+  flex: 1 1 280px;
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+}
+
+.testimonial__text {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.testimonial__author {
+  font-weight: 600;
+  color: #0077ff;
+}
+.cta {
+  padding: 6rem 2rem;
+  background: #0077ff;
+  color: white;
+  text-align: center;
+}
+
+.cta__title {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.cta__text {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.cta__actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.cta__actions .btn {
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  cursor: pointer;
+  background: #fff;
+  color: #0077ff;
+}
+
+.cta__actions .btn--secondary {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+/* ===================================== */
+/* RESPONSIVE HASTA 480px */
+/* ===================================== */
+@media (max-width: 480px) {
+
+  /* HERO */
+  .home {
+    height: 70vh;
+    padding: 1rem;
+  }
+
+  .home__title {
+    font-size: 1.8rem;
+    line-height: 2.2rem;
+  }
+
+  .home__subtitle {
+    font-size: 1rem;
+    line-height: 1.4rem;
     margin-bottom: 1.5rem;
-    color: #444;
-}
+  }
 
-.hero-image {
-    background: url('https://images.unsplash.com/photo-1527689368864-3a821dbccc34') center/cover;
-    width: 100%;
-    height: 260px;
-    border-radius: 18px;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-}
+  .home__cta {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.5rem;
+  }
 
-/* DESKTOP HERO */
-@media (min-width: 900px) {
-    .hero {
-        grid-template-columns: 1fr 1fr;
-        gap: 3rem;
-    }
+  /* GALERÍA */
+  .gallery {
+    padding: 3rem 1rem;
+  }
 
-    .hero-image {
-        height: 360px;
-    }
-}
+  .gallery__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
 
-/* SERVICES */
-.services h2 {
-    text-align: center;
-    font-size: 2.2rem;
-    margin-bottom: 2.5rem;
-}
+  /* TESTIMONIOS */
+  .testimonials {
+    padding: 3rem 1rem;
+  }
 
-.service-grid {
-    display: grid;
+  .testimonials__slider {
+    flex-direction: column;
     gap: 1.5rem;
-}
+  }
 
-.service-card {
-    background: #fff;
-    padding: 2rem;
-    border-radius: 16px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
-    text-align: center;
-    transition: 0.3s ease;
-}
+  .testimonial {
+    padding: 1.5rem;
+  }
 
-.service-card:hover {
-    transform: translateY(-6px);
-}
+  /* ESTADÍSTICAS */
+  .stats {
+    padding: 3rem 1rem;
+  }
 
-.service-card h3 {
-    margin-bottom: 0.5rem;
-    font-weight: 700;
-    font-size: 1.3rem;
-}
+  .stats__grid {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
 
-.service-card p {
-    color: #555;
-}
-
-/* GRID DESKTOP */
-@media (min-width: 800px) {
-    .service-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
-}
-
-/* INFO SECTION */
-.info-section {
-    display: grid;
-    gap: 2rem;
-    align-items: center;
-}
-
-.info-image {
-    width: 100%;
-    height: 260px;
-    border-radius: 18px;
-    background: url('https://images.unsplash.com/photo-1553877522-43269d4ea984') center/cover;
-}
-
-.info-text h2 {
+  .stat__number {
     font-size: 2rem;
-    margin-bottom: 1rem;
-}
+  }
 
-.info-text p {
-    color: #444;
-    margin-bottom: 1.5rem;
-}
+  .stat__label {
+    font-size: 0.95rem;
+  }
 
-/* DESKTOP INFO */
-@media (min-width: 900px) {
-    .info-section {
-        grid-template-columns: 1fr 1fr;
-    }
+  /* CTA FINAL */
+  .cta {
+    padding: 3rem 1rem;
+  }
 
-    .info-image {
-        height: 320px;
-    }
-}
+  .cta__title {
+    font-size: 1.8rem;
+  }
 
-/* CTA FINAL */
-.cta-final {
-    text-align: center;
-}
+  .cta__text {
+    font-size: 1rem;
+  }
 
-.cta-final h2 {
-    font-size: 2.2rem;
-    margin-bottom: 0.6rem;
-}
+  .cta__actions {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
 
-.cta-final p {
-    color: #555;
-    margin-bottom: 1.5rem;
-    font-size: 1.1rem;
+  .cta__actions .btn {
+    width: 100%;
+    font-size: 0.95rem;
+  }
 }

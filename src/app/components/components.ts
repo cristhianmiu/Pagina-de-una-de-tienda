@@ -1,14 +1,11 @@
 import { Component } from '@angular/core';
-import { Header } from './header/header';
-import { Home } from "./home/home";
-import { Footer } from './footer/footer';
+import { Home } from './home/home';
 
 @Component({
   selector: 'app-components',
-  imports: [Header, Home, Footer, ],
+  standalone: true,
+  imports: [Home],
   templateUrl: './components.html',
-  styleUrl: './components.scss',
+  styleUrls: ['./components.scss'],
 })
-export class Components {
-
-}
+export class Components {}

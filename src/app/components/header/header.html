@@ -1,50 +1,22 @@
 <header class="site-header">
     <div class="header-inner">
-        <!-- BRAND -->
-        <a href="#" class="brand">
+        <a routerLink="/" class="brand">
             <svg class="brand-logo" viewBox="0 0 100 100">
                 <rect x="10" y="10" width="80" height="80" rx="18" />
-                <path d="M30 65 L45 35 L70 70" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"
-                    stroke-linejoin="round" />
+                <path d="M30 65 L45 35 L70 70" fill="none" stroke="#fff" stroke-width="6"
+                    stroke-linecap="round" stroke-linejoin="round" />
             </svg>
             <span class="brand-text">MiMarca</span>
         </a>
 
-        <!-- NAV DESKTOP -->
-        <nav class="main-nav" [class.open]="">
+        <nav class="main-nav" [class.open]="false">
             <ul class="nav-list">
-                <li><a routerLink="/" href="#">Inicio</a></li>
-                <li><a routerLink="/producto" href="#">Productos</a></li>
-                <li><a routerLink="/servicio" href="#">Servicios</a></li>
-                <li><a routerLink="/blog" href="#">Blog</a></li>
-                <li><a routerLink="/contacto" href="#">Contacto</a></li>
+                <li><a routerLink="/">Inicio</a></li>
+                <li><a routerLink="/producto">Productos</a></li>
+                <li><a routerLink="/servicio">Servicios</a></li>
+                <li><a routerLink="/blog">Blog</a></li>
+                <li><a routerLink="/contacto">Contacto</a></li>
             </ul>
         </nav>
-
-        <!-- ACCIONES -->
-        <div class="header-actions">
-            <input type="search" placeholder="Buscar..." class="search-input" />
-
-            <a href="#" class="btn-primary">Comenzar</a>
-
-            <!-- HAMBURGER -->
-            <button class="hamburger" aria-label="menu">
-                <span class="line" [class.open]=""></span>
-                <span class="line" [class.open]=""></span>
-                <span class="line" [class.open]=""></span>
-            </button>
-        </div>
-    </div>
-
-    <!-- MENU MOVIL -->
-    <div class="mobile-menu">
-        <ul>
-            <li><a href="#">Inicio</a></li>
-            <li><a href="#">Productos</a></li>
-            <li><a href="#">Servicios</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">Contacto</a></li>
-            <li><a href="#" class="btn-primary mobile-btn">Comenzar</a></li>
-        </ul>
     </div>
 </header>
